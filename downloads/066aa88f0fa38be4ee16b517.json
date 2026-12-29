@@ -1,1 +1,49 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"TxyQffYZTxRTl49EgPUwtw==","iv":"oSRIapZ3Blk2rBSk","ciphertext":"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"}
+{
+  "competitor_id": "ilso",
+  "platform": "天猫",
+  "shop_name": "ilso旗舰店",
+  "shop_url": "https://ilso.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-12-08T11:21:05.312122+08:00",
+  "capture_status": "partial_capture",
+  "scope": "登录淘宝买家网页逐店核验，并核实所列规格。报价按页面显示，实际结算价待核实。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "【祛痘去闭口】ilso一苏闭口水韩国进口去粉刺去痘控油舒缓毛孔",
+      "product_id": "969874866569",
+      "product_url": "https://detail.tmall.com/item.htm?id=969874866569",
+      "sku": "150g 闭口水+湿敷棉*2+喷头",
+      "selected_sku_display_price": null,
+      "list_display_price": 162.0,
+      "display_price_kind": "detail",
+      "price_label": "优惠前起价；规格未选中，非最终结算价",
+      "alternative_price": null,
+      "alternative_price_condition": null,
+      "bundle_contents_raw": "切换大图模式 150g 闭口水+湿敷棉*2+喷头 千人加购 150.0g 闭口水联名款套盒+湿敷棉 220g 闭口水+湿敷棉*2+喷头",
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "优惠资格、叠加和结算页未核验",
+      "link_status": "商品详情可打开，已核验选中规格",
+      "unavailable_reason": "实际结算价及赠品资格待核实",
+      "visible_sku_options_excerpt": "切换大图模式 150g 闭口水+湿敷棉*2+喷头 千人加购 150.0g 闭口水联名款套盒+湿敷棉 220g 闭口水+湿敷棉*2+喷头",
+      "evidence": [
+        "daily-refresh-20261208/tmall-frontend-audit.json",
+        "daily-refresh-20261208/tmall-sku-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其他商品及销量排名待核实",
+    "实际结算价待核实",
+    "赠品条件待核实",
+    "选中规格对应金额待核实"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261208/tmall-frontend-audit.json"
+  ],
+  "source_record_file": "ilso-tmall-20261208-observations.json"
+}

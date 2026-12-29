@@ -1,0 +1,40 @@
+{
+  "competitor_id": "ilso",
+  "platform": "天猫",
+  "shop_name": "ilso旗舰店",
+  "shop_url": "https://ilso.tmall.com",
+  "captured_at": "2026-10-23T02:38:16.462Z",
+  "capture_status": "partial_capture",
+  "scope": "10月23日打开已保存商品链接并核对页面当前数字展示价；每店1款样本。未验证选中规格、优惠叠加或赠品资格。",
+  "extraction_method": "Browser Act当前登录Chrome渲染详情页；未下单、未领券、未入会",
+  "products": [
+    {
+      "rank": "样本",
+      "rank_basis": "按已保存的商品链接复访，不代表销量排序",
+      "title": "ilso一苏黑头导出液韩国进口黑头水控油去黑头粉刺全脸深层清洁",
+      "product_id": "800402756760",
+      "product_url": "https://detail.tmall.com/item.htm?id=800402756760",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 125.75,
+      "display_price_kind": "detail",
+      "price_label": "平台加补后起售价；未点选规格、未结算，不能充当SKU价",
+      "coupon_conditions": "官方立减33元；满480减60；送赠品",
+      "promotion_copy": "官方立减33元；满480减60；送赠品",
+      "gift_copy": "送赠品",
+      "gift_status": "仅页面宣传；适用规格、数量及资格未核验",
+      "raw_product_card": "已售 10万+\n可开专票\n1519人评价\"使用体验很好\"\n超7千回头客\n超9万人加购\n平台加补后\n￥\n125.75\n起\n优惠前￥162起\n官方推荐\n全网好价\n已享受:\n官方立减33元\n淘金币已抵3.25元\n新增商品价格解释功能\n知道了\n可再享:\n满480减60\n送赠品\n黑头导出液\n热销榜·第1名\n预计明天18点前送达\n快递: 免运费，可加价选顺丰\n浙江金华 至 上海市 宝山区 \n退货宝大促价保88VIP退货包运费破损包退过敏包退假一赔四极速退款7天无理由退换\n信用卡支付\n商品规格\n切换大图模式\n【敷出黑白头】黑头导出液150g+湿敷棉\n【蜡笔小新联名】黑头导出液150g+湿敷棉+黑头铲+热敷巾\n【铲去黑白头】黑头导出液150g+湿敷棉+黑头铲+热敷巾\n【清黑头收毛孔】黑头导出液150g+湿敷棉+收缩精华30ml\n【清黑头平闭口】黑头导出液150g（含棉铲）+闭口水150g\n【清黑头去暗黄】黑头导出液150g（含棉铲）+PDRN土豆泥面膜150g\n数量\n有货\n加入购物车\n领券购买\n收藏\n\n",
+      "link_status": "商品详情页已打开；规格及最终到手价未核验",
+      "captured_at": "2026-10-23T02:38:16.462Z",
+      "evidence": [
+        "本机原始快照: work/daily-refresh-20261023/tmall-products/ilso.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品当日详情",
+    "本商品选中SKU价",
+    "赠品适用规格及完整资格",
+    "同规格同条件第二时点比较"
+  ]
+}

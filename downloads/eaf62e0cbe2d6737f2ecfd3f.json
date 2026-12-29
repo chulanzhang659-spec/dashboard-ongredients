@@ -1,0 +1,439 @@
+{
+  "competitor_id": "torriden",
+  "platform": "抖音",
+  "shop_name": "Torriden桃瑞丹海外旗舰店",
+  "shop_url": "https://www.douyin.com/user/MS4wLjABAAAA5G2fsHaRzuwhKDyYTPKWxF25NmuKWRoo5EatD_dG-qQ",
+  "live_url": "https://live.douyin.com/6934450929",
+  "captured_at": "2026-10-23T02:01:16.982Z",
+  "capture_status": "partial_capture",
+  "scope": "10月23日Browser Act正常登录网页：已加载20张直播商品卡，非销量TOP；未完成的规格和赠品条件保持未知。",
+  "extraction_method": "Browser Act当前渲染页面DOM；未下单、未领券、未入会",
+  "products": [
+    {
+      "rank": 1,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】Torriden桃瑞丹玻尿酸面霜舒缓补水保湿喷雾120ml",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 89.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "快速补水,告别上妆卡粉1w收藏",
+      "raw_product_card": "x38\n讲解中\n【双11现货】Torriden桃瑞丹玻尿酸面霜舒缓补水保湿喷雾120ml\n快速补水,告别上妆卡粉1w收藏\n大促价\n¥89\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 2,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11囤货补水组合】Torriden桃瑞丹玻尿酸面霜喷雾+爽肤棉片组合",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 302.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "喷雾+棉片懒人姐妹囤货必备",
+      "raw_product_card": "2\n【双11囤货补水组合】Torriden桃瑞丹玻尿酸面霜喷雾+爽肤棉片组合\n喷雾+棉片懒人姐妹囤货必备\n大促价\n¥302\n¥399\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 3,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】Torriden桃瑞丹5重玻尿酸棉片保湿护肤80片补水精华",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 119.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": "券立减50元；券后价",
+      "promotion_copy": "券立减50元；券后价",
+      "raw_product_card": "3\n【双11现货】Torriden桃瑞丹5重玻尿酸棉片保湿护肤80片补水精华\n券立减50元\n券后价\n¥119\n¥169\n领券抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 4,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】Torriden桃瑞丹玻尿酸水光喷雾120ml补水保湿清爽",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 89.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "",
+      "raw_product_card": "4\n【双11现货】Torriden桃瑞丹玻尿酸水光喷雾120ml补水保湿清爽\n大促价\n¥89\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 5,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】Torriden桃瑞丹胶原蛋白精华喷雾谷胱甘肽保湿120ml",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 119.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "一喷即可即时改善保湿 /弹力",
+      "raw_product_card": "5\n【双11现货】Torriden桃瑞丹胶原蛋白精华喷雾谷胱甘肽保湿120ml\n一喷即可即时改善保湿 /弹力\n¥119\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 6,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】Torriden桃瑞丹神经酰胺滋润护唇膏保湿润唇单支",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 52.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": "券立减50元；券后价",
+      "promotion_copy": "修护唇膏 拍1到手2件；券立减50元；券后价",
+      "raw_product_card": "6\n【双11现货】Torriden桃瑞丹神经酰胺滋润护唇膏保湿润唇单支\n修护唇膏 拍1到手2件\n券立减50元\n券后价\n¥52\n¥102\n领券抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 7,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】Torriden桃瑞丹胶原蛋白唇膏11ml精华丰盈滋润弹力",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 69.0,
+      "price_label": "直播列表起售价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "",
+      "raw_product_card": "7\n【双11现货】Torriden桃瑞丹胶原蛋白唇膏11ml精华丰盈滋润弹力\n¥69\n起\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 8,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】桃瑞丹积雪草爽肤棉片保湿护肤舒缓补水润肤60片/盒",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 119.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": "敏皮舒缓精华棉片，拍1发3",
+      "gift_status": "仅列表宣传；适用规格、数量及资格待核验",
+      "coupon_conditions": "券立减50元；券后价",
+      "promotion_copy": "敏皮舒缓精华棉片，拍1发3；券立减50元；券后价",
+      "raw_product_card": "8\n【双11现货】桃瑞丹积雪草爽肤棉片保湿护肤舒缓补水润肤60片/盒\n敏皮舒缓精华棉片，拍1发3\n券立减50元\n券后价\n¥119\n¥169\n领券抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 9,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【店播专属】Torriden桃瑞丹玻尿酸面膜保湿补水升级款27ml*10片/盒",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 119.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "",
+      "raw_product_card": "9\n【店播专属】Torriden桃瑞丹玻尿酸面膜保湿补水升级款27ml*10片/盒\n大促价\n¥119\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 10,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11囤货组合装】Torriden桃瑞丹玻尿酸面霜喷雾+面膜组合",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 302.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "喷雾+面膜囤货补水效果更好",
+      "raw_product_card": "10\n【双11囤货组合装】Torriden桃瑞丹玻尿酸面霜喷雾+面膜组合\n喷雾+面膜囤货补水效果更好\n大促价\n¥302\n¥399\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 11,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11囤货组合装】Torriden桃瑞丹玻尿酸面霜喷雾+面膜+棉片组合",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 317.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "新手必入囤货懒人、补水姐妹必入",
+      "raw_product_card": "11\n【双11囤货组合装】Torriden桃瑞丹玻尿酸面霜喷雾+面膜+棉片组合\n新手必入囤货懒人、补水姐妹必入\n大促价\n¥317\n¥429\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 12,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【店播专属】桃瑞丹玻尿酸面膜护肤试用正品补水保湿6片装",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 89.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "",
+      "raw_product_card": "12\n【店播专属】桃瑞丹玻尿酸面膜护肤试用正品补水保湿6片装\n¥89\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 13,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】桃瑞丹玻尿酸水润泡泡精华精华液保湿补水护肤115ml",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 178.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "10层吸收,妆容服帖打造水肌肤",
+      "raw_product_card": "13\n【双11现货】桃瑞丹玻尿酸水润泡泡精华精华液保湿补水护肤115ml\n10层吸收,妆容服帖打造水肌肤\n¥178\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 14,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】Torriden桃瑞丹低分子玻尿酸安瓶精华液精华50ml/瓶",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 119.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": "干皮补水精华加赠10ml体验装",
+      "gift_status": "仅列表宣传；适用规格、数量及资格待核验",
+      "coupon_conditions": "券立减50元；券后价",
+      "promotion_copy": "干皮补水精华加赠10ml体验装；券立减50元；券后价",
+      "raw_product_card": "14\n【双11现货】Torriden桃瑞丹低分子玻尿酸安瓶精华液精华50ml/瓶\n干皮补水精华加赠10ml体验装\n券立减50元\n券后价\n¥119\n¥169\n领券抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 15,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【店播专属】桃瑞丹低分子玻尿酸肌底液保湿补水护肤200ml升级版",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 99.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "",
+      "raw_product_card": "15\n【店播专属】桃瑞丹低分子玻尿酸肌底液保湿补水护肤200ml升级版\n大促价\n¥99\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 16,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】桃瑞丹玻尿酸爽肤水湿敷保湿补水升级版大容量300ml",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 109.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": "补水加倍爽肤水 拍1发6",
+      "gift_status": "仅列表宣传；适用规格、数量及资格待核验",
+      "coupon_conditions": "券立减50元；券后价",
+      "promotion_copy": "补水加倍爽肤水 拍1发6；券立减50元；券后价",
+      "raw_product_card": "16\n【双11现货】桃瑞丹玻尿酸爽肤水湿敷保湿补水升级版大容量300ml\n补水加倍爽肤水 拍1发6\n券立减50元\n券后价\n¥109\n¥159\n领券抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 17,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】Torriden桃瑞丹啫喱面霜补水保湿护肤升级版",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 139.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "",
+      "raw_product_card": "17\n【双11现货】Torriden桃瑞丹啫喱面霜补水保湿护肤升级版\n¥139\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 18,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】桃瑞丹淡化唇纹滋润唇膏补水精华保湿润唇11ml/支*2",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 89.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": "券立减50元；券后价",
+      "promotion_copy": "券立减50元；券后价",
+      "raw_product_card": "18\n【双11现货】桃瑞丹淡化唇纹滋润唇膏补水精华保湿润唇11ml/支*2\n券立减50元\n券后价\n¥89\n¥139\n领券抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 19,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】Torriden桃瑞丹神经酰胺唇膏保湿+胶原蛋白润唇精华",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 109.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "",
+      "raw_product_card": "19\n【双11现货】Torriden桃瑞丹神经酰胺唇膏保湿+胶原蛋白润唇精华\n大促价\n¥109\n¥119\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 20,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11现货】Torriden桃瑞丹玻尿酸面霜补水护肤保湿喷雾120ml*2",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 179.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": "两支更划算 送中样50ml",
+      "gift_status": "仅列表宣传；适用规格、数量及资格待核验",
+      "coupon_conditions": null,
+      "promotion_copy": "两支更划算 送中样50ml",
+      "raw_product_card": "20\n【双11现货】Torriden桃瑞丹玻尿酸面霜补水护肤保湿喷雾120ml*2\n两支更划算 送中样50ml\n大促价\n¥179\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-23T02:01:16.982Z",
+      "evidence": [
+        "../patrol-chrome-20261023/torriden-authenticated-list.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品选中SKU及价格",
+    "赠品适用规格和完整资格",
+    "稳定商品ID与商品链接",
+    "第二个同规格同优惠可比快照"
+  ]
+}

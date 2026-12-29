@@ -1,0 +1,40 @@
+{
+  "competitor_id": "pramy",
+  "platform": "天猫",
+  "shop_name": "柏瑞美旗舰店",
+  "shop_url": "https://boruimeihzp.tmall.com",
+  "captured_at": "2026-10-23T02:38:57.145Z",
+  "capture_status": "partial_capture",
+  "scope": "10月23日打开已保存商品链接并核对页面当前数字展示价；每店1款样本。未验证选中规格、优惠叠加或赠品资格。",
+  "extraction_method": "Browser Act当前登录Chrome渲染详情页；未下单、未领券、未入会",
+  "products": [
+    {
+      "rank": "样本",
+      "rank_basis": "按已保存的商品链接复访，不代表销量排序",
+      "title": "PRAMY/柏瑞美定妆喷雾持久定妆保湿控油不易脱妆便携带",
+      "product_id": "581333547897",
+      "product_url": "https://detail.tmall.com/item.htm?id=581333547897",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 41.47,
+      "display_price_kind": "detail",
+      "price_label": "店铺优惠后展示价；未点选规格、未结算，不能充当SKU价",
+      "coupon_conditions": "官方立减15%省7.4元；满480减60；送赠品",
+      "promotion_copy": "官方立减15%省7.4元；满480减60；送赠品",
+      "gift_copy": "送赠品",
+      "gift_status": "仅页面宣传；适用规格、数量及资格未核验",
+      "raw_product_card": "已售 100万+\n可开发票\n4707人评价\"使用体验很好\"\n超10万回头客\n超49万人加购\n店铺优惠后\n￥\n41.47\n优惠前￥48.87\n官方推荐\n全网好价\n已享受:\n官方立减15%省7.4元\n新增商品价格解释功能\n知道了\n可再享:\n满480减60\n送赠品\n定妆喷雾\n回购榜·第1名\n预计后天送达\n快递: 免运费\n多仓发货 至 上海市 宝山区 \n退货宝大促价保破损包退过敏包退88VIP退货包运费假一赔四极速退款7天无理由退换\n信用卡支付\n净含量\n切换大图模式\n100ml 柔焦雾面-经典款\n推荐\n100g 水光亮面-经典款\n100.0ml 柔焦雾面-磁吸控油款\n100.0g 水光亮面-磁吸控油款\n60ml 白加黑定妆CP-经典便携装30ml*2\n数量\n有货\n领券购买\n收藏\n\n规则协议\n淘宝规则\n平台服务协议\n新手上路\n0元开店\n天猫开店\n商家服务\n付款方式\n快捷支付\n余额宝\n蚂蚁花呗\n淘宝特色\n阿里旺旺\n官方客服\n\n阿里巴巴集团淘宝天猫1688一淘阿里健康全球速卖通阿里巴巴国际站高德飞猪优",
+      "link_status": "商品详情页已打开；规格及最终到手价未核验",
+      "captured_at": "2026-10-23T02:38:57.145Z",
+      "evidence": [
+        "本机原始快照: work/daily-refresh-20261023/tmall-products/pramy.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品当日详情",
+    "本商品选中SKU价",
+    "赠品适用规格及完整资格",
+    "同规格同条件第二时点比较"
+  ]
+}

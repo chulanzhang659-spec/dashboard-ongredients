@@ -1,0 +1,33 @@
+{
+  "competitor_id": "ilso",
+  "platform": "天猫",
+  "shop_name": "ilso旗舰店",
+  "shop_url": "https://ilso.tmall.com",
+  "captured_at": "2026-10-21T01:43:22.344Z",
+  "capture_status": "partial_capture",
+  "scope": "10月21日逐店打开天猫首页；商品卡片可见，但价格只有¥符号、无数字；买家登录失效，商品详情未能复核",
+  "products": [],
+  "missing": [
+    "今日商品详情与选中SKU数字总价",
+    "优惠及赠品适用条件",
+    "当日销量TOP证据"
+  ],
+  "blocker": null,
+  "storefront_card_titles": [
+    "ilso一苏进口鼻贴去黑头贴吸黑头导出液草莓鼻收缩毛孔深层清洁女",
+    "【毛孔收缩精华】ilso一苏毛孔紧致精华液保湿女黑头导出液去黑头",
+    "ilso一苏黑头导出液韩国进口黑头水控油去黑头粉刺全脸深层清洁",
+    "ilso一苏韩国进口黑头导出精华液去黑头水美容院毛孔清洁控油",
+    "【毛孔三维管理】ilso一苏黑头导出液去黑头水清洁毛孔紧致精华液",
+    "【便携装-导出液50g】ilso一苏去黑头导出液去黑头水全脸清洁女",
+    "ilso一苏韩国进口黑头导出液闭口水组合去黑头闭口控油温和清洁女",
+    "ilso一苏韩国进口去黑头导出液控油温和清洁去白头粉刺神器女100g",
+    "ilso一苏xHelloKitty联名款去黑头导出液去白头粉刺控油温和清洁",
+    "【蜡笔小新联名】ilso一苏控油闭口水三合一套盒去闭口祛痘清洁女"
+  ],
+  "method": "Browser Act Chrome 买家前台正常网页；2026-10-21逐店尝试",
+  "raw_audit_files": [
+    "tmall-storefront-20261021-audit.json",
+    "tmall-known-skus-20261021-audit.json"
+  ]
+}

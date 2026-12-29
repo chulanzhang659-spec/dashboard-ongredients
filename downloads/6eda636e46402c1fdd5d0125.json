@@ -1,1 +1,47 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"TxyQffYZTxRTl49EgPUwtw==","iv":"nUFp2Q1nyRAqN/tx","ciphertext":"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"}
+{
+  "competitor_id": "ilso",
+  "platform": "天猫",
+  "shop_name": "ilso旗舰店",
+  "shop_url": "https://ilso.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-11-25T10:35:10.254934+08:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-11-25 登录淘宝买家网页逐店核验店铺，并进入首个可见商品详情；数字展示价、页面优惠提示和可见规格组合已留证。未选择SKU、未进入结算，不把页面起价当成交价。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "【祛痘去闭口】ilso一苏闭口水韩国进口去粉刺去痘控油舒缓毛孔",
+      "product_id": "969874866569",
+      "product_url": "https://detail.tmall.com/item.htm?id=969874866569&mi_id=0000RmWYDrakFUTCHtmBELWmkpypqY5QBV4UQSE2QjoMnBM&scene=taobao_shop&spm=a21dvs.23580594.0.0.1d292c1bP4mGd8",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 129.0,
+      "display_price_kind": "detail",
+      "price_label": "店铺优惠后起价；规格未选中，非最终结算价",
+      "alternative_price": 162.0,
+      "alternative_price_condition": "页面显示优惠前起价或标价；规格未选中",
+      "bundle_contents_raw": "切换大图模式 150g 闭口水+湿敷棉*2+喷头 千人加购 150.0g 闭口水联名款套盒+湿敷棉 220g 闭口水+湿敷棉*2+喷头",
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "页面已享受提示：超级立减33元; 页面可再享提示：27号晚8点满200减25 淘金币可抵9.72元起 送你500淘金币，下单直抵5元（资格未核验）",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "切换大图模式 150g 闭口水+湿敷棉*2+喷头 千人加购 150.0g 闭口水联名款套盒+湿敷棉 220g 闭口水+湿敷棉*2+喷头",
+      "evidence": [
+        "daily-refresh-20261125/tmall-frontend-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未完整核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261125/tmall-frontend-audit.json"
+  ],
+  "source_record_file": "ilso-tmall-20261125-observations.json"
+}

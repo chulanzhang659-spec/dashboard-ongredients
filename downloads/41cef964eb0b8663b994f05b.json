@@ -1,0 +1,25 @@
+[
+  {
+    "capture_key": "planner",
+    "competitor_id": "planner",
+    "shop_name": "PLANNER珀兰娜官方旗舰店",
+    "shop_links": [
+      "https://haohuo.jinritemai.com/views/shop/index?id=CejvXEf"
+    ],
+    "captured_at": "2026-11-25T02:31:19.843Z",
+    "period": "近30天 (2026/10/26 ~ 2026/11/24)",
+    "metrics": {
+      "销售额": "-",
+      "销量": "-",
+      "销售均价": "-",
+      "带货商品": "-",
+      "带货视频": "-",
+      "带货直播": "-",
+      "带货达人": "-"
+    },
+    "daily_rows": [],
+    "identity_status": "verified_exact_profile",
+    "identity_basis": "与既有核验记录店铺ID一致；账号关联状态沿用原核验日期，不把同名当匹配",
+    "limitation": "近30天为滚动区间估计；逐日只包含当前已加载分页；旧月度历史保留其原采集日期"
+  }
+]

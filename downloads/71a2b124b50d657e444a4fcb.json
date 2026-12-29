@@ -1,1 +1,49 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"TxyQffYZTxRTl49EgPUwtw==","iv":"pNSgMZiJaDQkRyKR","ciphertext":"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"}
+{
+  "competitor_id": "pramy",
+  "platform": "天猫",
+  "shop_name": "柏瑞美旗舰店",
+  "shop_url": "https://boruimeihzp.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-12-08T11:21:29.730369+08:00",
+  "capture_status": "partial_capture",
+  "scope": "登录淘宝买家网页逐店核验，并核实所列规格。报价按页面显示，实际结算价待核实。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "PRAMY/柏瑞美定妆喷雾+黑胡椒散粉组合定妆更持久",
+      "product_id": "618456026304",
+      "product_url": "https://detail.tmall.com/item.htm?id=618456026304",
+      "sku": "柔焦雾面+散粉01#透白色",
+      "selected_sku_display_price": null,
+      "list_display_price": 174.9,
+      "display_price_kind": "detail",
+      "price_label": "优惠前展示价；规格未选中，非最终结算价",
+      "alternative_price": null,
+      "alternative_price_condition": null,
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "优惠资格、叠加和结算页未核验",
+      "link_status": "商品详情可打开，已核验选中规格",
+      "unavailable_reason": "实际结算价及赠品资格待核实",
+      "visible_sku_options_excerpt": null,
+      "evidence": [
+        "daily-refresh-20261208/tmall-frontend-audit.json",
+        "daily-refresh-20261208/tmall-sku-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其他商品及销量排名待核实",
+    "实际结算价待核实",
+    "赠品条件待核实",
+    "选中规格对应金额待核实"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261208/tmall-frontend-audit.json"
+  ],
+  "source_record_file": "pramy-tmall-20261208-observations.json"
+}

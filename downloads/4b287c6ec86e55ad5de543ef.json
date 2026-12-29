@@ -1,1 +1,95 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"TxyQffYZTxRTl49EgPUwtw==","iv":"868UYXup9kuSpn2+","ciphertext":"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"}
+{
+  "competitor_id": "pramy",
+  "platform": "抖音",
+  "shop_name": "PRAMY柏瑞美官方旗舰店",
+  "shop_url": "https://www.douyin.com/user/MS4wLjABAAAAYQ1WZeZvg_DcYspxHPzHfuF3EOKAXkhDmEankNhKMgMV7JHS18GFEFg3z38mmfd4",
+  "live_url": "https://live.douyin.com/190032750173",
+  "captured_at": "2026-11-23T10:18:22.653116+08:00",
+  "capture_status": "partial_capture",
+  "scope": "已逐店打开抖音直播间并读取最多5条商品卡；列表价和活动文案仅作当时快照，选中SKU、赠品资格和销量排名未核验。",
+  "extraction_method": "Browser Act读取正常Chrome网页可见商品列表；未进入结算或读取隐藏接口",
+  "products": [
+    {
+      "rank": 1,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【金靖推荐】PRAMY柏瑞美&WAKUKU联名定妆喷雾控油保湿防水防汗",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 89.9,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": "送同款30ml小喷雾（仅列表宣传，条件待核验）",
+      "gift_reason": null,
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 2,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "PRAMY柏瑞美WAKUKU联名定妆喷雾8瓶囤货装快速定妆保湿控油粉彩风",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 169.9,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": "老粉囤货装！到手8瓶！（仅列表宣传，条件待核验）",
+      "gift_reason": null,
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 3,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "PRAMY/柏瑞美定妆喷雾快速定妆保湿补水控油两瓶装便携带粉彩风",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 89.9,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 4,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "PRAMY/柏瑞美定妆喷雾8瓶囤货装持久定妆保湿控油便携带粉彩风",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 169.9,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": "经典款老粉囤货装！到手8瓶！（仅列表宣传，条件待核验）",
+      "gift_reason": null,
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 5,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "PRAMY/柏瑞美化妆师持妆定妆喷雾银瓶控油保湿便携带（达人专属）",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 69.9,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    }
+  ],
+  "missing": [
+    "选中SKU价格",
+    "赠品资格及库存",
+    "商品稳定链接",
+    "销量排名口径"
+  ],
+  "source_record_file": "pramy-douyin-20261123-observations.json"
+}

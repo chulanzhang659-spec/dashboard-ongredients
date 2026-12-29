@@ -1,1 +1,34 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"TxyQffYZTxRTl49EgPUwtw==","iv":"WbFvK8gsO6heFuYM","ciphertext":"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"}
+{
+  "competitor_id": "pramy",
+  "platform": "天猫",
+  "shop_name": "柏瑞美旗舰店",
+  "shop_url": "https://boruimeihzp.tmall.com",
+  "captured_at": "2026-10-21T01:43:38.982Z",
+  "capture_status": "partial_capture",
+  "scope": "10月21日逐店打开天猫首页；商品卡片可见，但价格只有¥符号、无数字；买家登录失效，商品详情未能复核",
+  "products": [],
+  "missing": [
+    "今日商品详情与选中SKU数字总价",
+    "优惠及赠品适用条件",
+    "当日销量TOP证据"
+  ],
+  "blocker": null,
+  "storefront_card_titles": [
+    "PRAMY/柏瑞美定妆喷雾持久定妆保湿控油不易脱妆便携带",
+    "PRAMY/柏瑞美定妆喷雾持久定妆不易脱妆定妆便携带30ml",
+    "PRAMY/柏瑞美定妆喷雾持久定妆保湿控油不易脱妆-T",
+    "PRAMY/柏瑞美散粉黑胡椒散粉定妆粉定妆自然",
+    "PRAMY/柏瑞美鎏金蜜粉盒分装盒便携带粉扑定妆粉盒",
+    "PRAMY/柏瑞美定妆喷雾+黑胡椒散粉组合定妆更持久",
+    "【会员专享】柏瑞美限定购物金即充即用享折上折",
+    "PRAMY/柏瑞美定妆喷雾持久定妆控油不易脱妆快乐小狗屋联名款",
+    "PRAMY/柏瑞美定妆喷雾持久保湿不易脱妆-T",
+    "PRAMY/柏瑞美大码黄油保湿妆前乳舒缓24H服帖持妆抗暗沉"
+  ],
+  "method": "Browser Act Chrome 买家前台正常网页；2026-10-21逐店尝试",
+  "raw_audit_files": [
+    "tmall-storefront-20261021-audit.json",
+    "tmall-known-skus-20261021-audit.json"
+  ],
+  "source_record_file": "pramy-tmall-20261021-observations.json"
+}

@@ -1,1 +1,34 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"TxyQffYZTxRTl49EgPUwtw==","iv":"FhYtBNHpbMbs5UB7","ciphertext":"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"}
+{
+  "competitor_id": "torriden",
+  "platform": "天猫",
+  "shop_name": "Torriden海外旗舰店",
+  "shop_url": "https://torriden.tmall.com",
+  "captured_at": "2026-10-21T01:43:31.588Z",
+  "capture_status": "partial_capture",
+  "scope": "10月21日逐店打开天猫首页；商品卡片可见，但价格只有¥符号、无数字；买家登录失效，商品详情未能复核",
+  "products": [],
+  "missing": [
+    "今日商品详情与选中SKU数字总价",
+    "优惠及赠品适用条件",
+    "当日销量TOP证据"
+  ],
+  "blocker": null,
+  "storefront_card_titles": [
+    "韩国Torriden桃瑞丹洗面奶玻尿酸氨基酸清洁保湿控油官方旗舰正品",
+    "【韩国进口面霜】韩国Torriden桃瑞丹啫喱面霜玻尿酸补水保湿滋润",
+    "【韩国进口精华】韩国Torriden桃瑞丹精华液安瓶玻尿酸补水保湿液",
+    "【韩国进口面膜】韩国Torriden桃瑞丹面膜贴片玻尿酸精华液补水",
+    "韩国Torriden桃瑞丹润神经酰胺唇膏精华液滋润保湿防干裂护理正品",
+    "韩国Torriden桃瑞丹爽肤棉片积雪草清洁去角质舒缓官方旗舰店正品",
+    "【韩国进口棉片】韩国torriden桃瑞丹5重玻尿酸爽肤棉片改善肌理",
+    "【紧致精华】torriden胶原蛋白弹力紧致安瓶桃瑞丹改善毛孔精华",
+    "【超值玻尿酸套装】桃瑞丹玻尿酸面部护理套装面膜精华液面霜",
+    "【2支装】桃瑞丹唇部精华胶原蛋白紧致唇膏神经酰胺"
+  ],
+  "method": "Browser Act Chrome 买家前台正常网页；2026-10-21逐店尝试",
+  "raw_audit_files": [
+    "tmall-storefront-20261021-audit.json",
+    "tmall-known-skus-20261021-audit.json"
+  ],
+  "source_record_file": "torriden-tmall-20261021-observations.json"
+}

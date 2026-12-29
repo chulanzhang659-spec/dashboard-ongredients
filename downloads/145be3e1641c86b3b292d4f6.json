@@ -1,0 +1,40 @@
+{
+  "competitor_id": "torriden",
+  "platform": "天猫",
+  "shop_name": "Torriden海外旗舰店",
+  "shop_url": "https://torriden.tmall.com",
+  "captured_at": "2026-10-23T02:39:16.577Z",
+  "capture_status": "partial_capture",
+  "scope": "10月23日打开已保存商品链接并核对页面当前数字展示价；每店1款样本。未验证选中规格、优惠叠加或赠品资格。",
+  "extraction_method": "Browser Act当前登录Chrome渲染详情页；未下单、未领券、未入会",
+  "products": [
+    {
+      "rank": "样本",
+      "rank_basis": "按已保存的商品链接复访，不代表销量排序",
+      "title": "韩国Torriden桃瑞丹润神经酰胺唇膏精华液滋润保湿防干裂护理正品",
+      "product_id": "670812167688",
+      "product_url": "https://detail.tmall.hk/hk/item.htm?id=670812167688",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 39.41,
+      "display_price_kind": "detail",
+      "price_label": "平台加补后展示价；未点选规格、未结算，不能充当SKU价",
+      "coupon_conditions": "官方立减15%省7.5元；满480减60；国际加补券满260减25；送赠品；领券购买",
+      "promotion_copy": "官方立减15%省7.5元；满480减60；国际加补券满260减25；送赠品；领券购买",
+      "gift_copy": "送赠品",
+      "gift_status": "仅页面宣传；适用规格、数量及资格未核验",
+      "raw_product_card": "已售 5万+\n221人评价\"使用体验很好\"\n超2千回头客\n超5万人加购\n平台加补后\n￥\n39.41\n优惠前￥49.5\n10月29日 24点\n结束\n进口税 价格已含税\n已享受:\n官方立减15%省7.5元\n淘金币已抵0.49元\n新增商品价格解释功能\n知道了\n可再享:\n满480减60\n国际加补券满260减25\n送赠品\n6期免息\n轻松领红包，惊喜周边免费拿！\n18:30前付款，10月24日送货上门，晚到必赔\n顺丰包邮\n宁波慈溪保税区 至 上海市 宝山区 \n退货宝大促价保7天无理由退货正品保障过敏包退品质严保证照公示88VIP退货包运费\n信用卡支付\n净含量\n切换大图模式\n11ml\n推荐\n数量\n有货\n领券购买\n收藏\n\n规则协议\n淘宝规则\n平台服务协议\n新手上路\n0元开店\n天猫开店\n商家服务\n付款方式\n快捷支付\n余额宝\n蚂蚁花呗\n淘宝特色\n阿里旺旺\n官方客服\n\n阿里巴巴集团淘宝天猫1688一淘阿里健康全球速卖通阿里巴巴国际站高德飞猪优酷大麦阿里影业钉钉支付宝阿里妈妈阿里云TAO\n\n关于淘宝营销中心廉政",
+      "link_status": "商品详情页已打开；规格及最终到手价未核验",
+      "captured_at": "2026-10-23T02:39:16.577Z",
+      "evidence": [
+        "本机原始快照: work/daily-refresh-20261023/tmall-products/torriden.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品当日详情",
+    "本商品选中SKU价",
+    "赠品适用规格及完整资格",
+    "同规格同条件第二时点比较"
+  ]
+}

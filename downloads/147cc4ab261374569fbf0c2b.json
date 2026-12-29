@@ -1,0 +1,40 @@
+{
+  "competitor_id": "planner",
+  "platform": "天猫",
+  "shop_name": "PLANNER珀兰娜官方旗舰店",
+  "shop_url": "https://planner.tmall.com",
+  "captured_at": "2026-10-23T02:38:48.950Z",
+  "capture_status": "partial_capture",
+  "scope": "10月23日打开已保存商品链接并核对页面当前数字展示价；每店1款样本。未验证选中规格、优惠叠加或赠品资格。",
+  "extraction_method": "Browser Act当前登录Chrome渲染详情页；未下单、未领券、未入会",
+  "products": [
+    {
+      "rank": "样本",
+      "rank_basis": "按已保存的商品链接复访，不代表销量排序",
+      "title": "【双11立即抢】PLANNER珀兰娜遮毛孔隐形控油妆前乳隔离霜贴贴霜",
+      "product_id": "594272805322",
+      "product_url": "https://detail.tmall.com/item.htm?id=594272805322",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 79.0,
+      "display_price_kind": "detail",
+      "price_label": "店铺优惠后展示价；未点选规格、未结算，不能充当SKU价",
+      "coupon_conditions": "官方立减23元；满480减60",
+      "promotion_copy": "官方立减23元；满480减60",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "raw_product_card": "已售 30万+\n可开发票\n1928人评价\"很好用\"\n超1万回头客\n超34万人加购\n店铺优惠后\n￥\n79\n优惠前￥102\n官方推荐\n全网好价\n已享受:\n官方立减23元\n新增商品价格解释功能\n知道了\n可再享:\n满480减60\n国家贴息3期免息\n控油妆前隔离\n热销榜·第1名\n预计明天18点前送达\n快递: 免运费\n江苏淮安 至 上海市 宝山区 \n退货宝大促价保过敏包退88VIP退货包运费假一赔四极速退款7天无理由退换\n信用卡支付\n颜色\n切换大图模式\n哑光柔护版【敏肌适用】单支*96%敏感肌顾客选择*\n店长主推\n哑光柔护版【敏肌适用】双支*96%敏感肌顾客选择*\n哑光柔护版【敏肌适用】单支+精华定妆喷雾30ml*96%敏感肌顾客选择*\n哑光经典版 单支*68%顾客选择*\n哑光经典版 双支*62%老顾客选择*\n万人加购\n哑光经典版 单支+精华定妆喷雾30ml*11%顾客选择*\n【质感底妆CP】经典版妆前乳+清透粉饼\n官方小贴士：柔护版#特添贵妇温和成分，维稳舒缓更安心✅\n专业化妆师推荐：毛孔隐形妆前",
+      "link_status": "商品详情页已打开；规格及最终到手价未核验",
+      "captured_at": "2026-10-23T02:38:48.950Z",
+      "evidence": [
+        "本机原始快照: work/daily-refresh-20261023/tmall-products/planner.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品当日详情",
+    "本商品选中SKU价",
+    "赠品适用规格及完整资格",
+    "同规格同条件第二时点比较"
+  ]
+}

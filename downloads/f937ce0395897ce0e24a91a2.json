@@ -1,1 +1,95 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"TxyQffYZTxRTl49EgPUwtw==","iv":"Oow1zcUMqcSbnfSP","ciphertext":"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"}
+{
+  "competitor_id": "ilso",
+  "platform": "抖音",
+  "shop_name": "ILSO官方旗舰店",
+  "shop_url": "https://www.douyin.com/user/MS4wLjABAAAA39_-lr9ASKcfivsci5Tbw8lxOPMkay7Rs_QeFFI49-KKF2PqV52PjmZXlt-s8ys0",
+  "live_url": "https://live.douyin.com/961904660758",
+  "captured_at": "2026-11-16T10:06:31.168871+08:00",
+  "capture_status": "partial_capture",
+  "scope": "已逐店打开抖音直播间并读取最多5条商品卡；列表价和活动文案仅作当时快照，选中SKU、赠品资格和销量排名未核验。",
+  "extraction_method": "Browser Act读取正常Chrome网页可见商品列表；未进入结算或读取隐藏接口",
+  "products": [
+    {
+      "rank": 1,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11限时返场】黑头导出液+闭口水控油去黑头毛孔清洁收敛毛孔zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 139.0,
+      "price_label": "直播列表起价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 2,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【220g大容量导出液】黑头导出液大容量套组控油去黑头毛孔清洁zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 99.0,
+      "price_label": "直播列表起价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 3,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【联名上线】ILSO一苏闭口水HelloKitty联名去粉刺舒缓祛痘控油zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 99.0,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 4,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【联名鼻贴】ILSO一苏蜡笔小新联名去黑头鼻贴导出收缩毛孔控油清洁",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 39.0,
+      "price_label": "直播列表起价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 5,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【虞书欣同款包挂帆布包】ilso一苏黑头导出液+闭口水套组",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 300.0,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    }
+  ],
+  "missing": [
+    "选中SKU价格",
+    "赠品资格及库存",
+    "商品稳定链接",
+    "销量排名口径"
+  ],
+  "source_record_file": "ilso-douyin-20261116-observations.json"
+}

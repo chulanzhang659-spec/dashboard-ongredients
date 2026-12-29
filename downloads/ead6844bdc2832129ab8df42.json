@@ -1,0 +1,143 @@
+[
+  {
+    "capture_key": "planner",
+    "competitor_id": "planner",
+    "shop_name": "PLANNER珀兰娜官方旗舰店",
+    "shop_links": [
+      "https://haohuo.jinritemai.com/views/shop/index?id=CejvXEf"
+    ],
+    "captured_at": "2026-11-24T02:50:12.273Z",
+    "period": "近30天 (2026/10/25 ~ 2026/11/23)",
+    "metrics": {
+      "销售额": "1000w+",
+      "销量": "25w-50w",
+      "销售均价": "50-100",
+      "带货商品": "43",
+      "带货视频": "5019",
+      "带货直播": "1.2w",
+      "带货达人": "2394"
+    },
+    "daily_rows": [
+      {
+        "date": "2026/11/23",
+        "sales": "25w-50w",
+        "volume": "2500-5000",
+        "orders": "5000-1w",
+        "views": "4.4w",
+        "conversion": "10%-15%",
+        "products": "23",
+        "active_products": "17",
+        "videos": "99",
+        "lives": "486",
+        "creators": "456"
+      },
+      {
+        "date": "2026/11/22",
+        "sales": "50w-100w",
+        "volume": "5000-1w",
+        "orders": "5000-1w",
+        "views": "9.3w",
+        "conversion": "5%-10%",
+        "products": "24",
+        "active_products": "18",
+        "videos": "129",
+        "lives": "448",
+        "creators": "424"
+      },
+      {
+        "date": "2026/11/21",
+        "sales": "100w-250w",
+        "volume": "1w-2.5w",
+        "orders": "5000-1w",
+        "views": "10.4w",
+        "conversion": "5%-10%",
+        "products": "28",
+        "active_products": "19",
+        "videos": "266",
+        "lives": "466",
+        "creators": "482"
+      },
+      {
+        "date": "2026/11/20",
+        "sales": "100w-250w",
+        "volume": "1w-2.5w",
+        "orders": "5000-1w",
+        "views": "10.8w",
+        "conversion": "5%-10%",
+        "products": "28",
+        "active_products": "22",
+        "videos": "274",
+        "lives": "514",
+        "creators": "529"
+      },
+      {
+        "date": "2026/11/19",
+        "sales": "50w-100w",
+        "volume": "1w-2.5w",
+        "orders": "5000-1w",
+        "views": "11.0w",
+        "conversion": "5%-10%",
+        "products": "27",
+        "active_products": "20",
+        "videos": "239",
+        "lives": "498",
+        "creators": "491"
+      },
+      {
+        "date": "2026/11/18",
+        "sales": "50w-100w",
+        "volume": "5000-1w",
+        "orders": "5000-1w",
+        "views": "9.1w",
+        "conversion": "5%-10%",
+        "products": "23",
+        "active_products": "20",
+        "videos": "314",
+        "lives": "514",
+        "creators": "565"
+      },
+      {
+        "date": "2026/11/17",
+        "sales": "100w-250w",
+        "volume": "1w-2.5w",
+        "orders": "5000-1w",
+        "views": "9.5w",
+        "conversion": "5%-10%",
+        "products": "24",
+        "active_products": "20",
+        "videos": "265",
+        "lives": "510",
+        "creators": "549"
+      },
+      {
+        "date": "2026/11/16",
+        "sales": "100w-250w",
+        "volume": "1w-2.5w",
+        "orders": "1w-2.5w",
+        "views": "10.4w",
+        "conversion": "10%-15%",
+        "products": "22",
+        "active_products": "19",
+        "videos": "360",
+        "lives": "485",
+        "creators": "545"
+      },
+      {
+        "date": "2026/11/15",
+        "sales": "100w-250w",
+        "volume": "1w-2.5w",
+        "orders": "5000-1w",
+        "views": "10.9w",
+        "conversion": "5%-10%",
+        "products": "26",
+        "active_products": "20",
+        "videos": "362",
+        "lives": "460",
+        "creators": "515"
+      }
+    ],
+    "identity_status": "verified_exact_profile",
+    "identity_basis": "与既有核验记录店铺ID一致；账号关联状态沿用原核验日期，不把同名当匹配",
+    "limitation": "近30天为滚动区间估计；逐日只包含当前已加载分页；旧月度历史保留其原采集日期"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "competitor_id": "pramy",
+  "platform": "天猫",
+  "shop_name": "柏瑞美旗舰店",
+  "shop_url": "https://boruimeihzp.tmall.com",
+  "captured_at": "2026-10-20T04:35:26.859Z",
+  "capture_status": "partial_capture",
+  "scope": "10月20日正常打开天猫商品详情并复查历史样本首款；选中规格已核验；当日总价只记录完整显示的数值",
+  "products": [
+    {
+      "rank": "旧样本1",
+      "rank_basis": "复查历史已核验商品，不代表今日销量排名",
+      "title": "PRAMY/柏瑞美定妆喷雾持久定妆保湿控油不易脱妆便携带",
+      "product_id": "581333547897",
+      "product_url": "https://detail.tmall.com/item.htm?abbucket=0&id=581333547897&mi_id=0000nOchvs3h4GsmwO250wVVIauGwMZ29KLYVDj10iDjWDw&ns=1&skuId=5311278656951&xxc=taobaoSearch",
+      "sku": "60ml 白加黑定妆CP-经典便携装30ml*2",
+      "selected_sku_display_price": null,
+      "price_label": "页面展示为预售定金、起价或遮罩价，当前选中规格总成交价未完整显示",
+      "alternative_price": null,
+      "alternative_price_condition": null,
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "今日商品页未取得可确认的独立赠品条件",
+      "coupon_conditions": "具体领券、会员资格、叠加及结算未操作核实",
+      "link_status": "页面可打开；规格已选中",
+      "unavailable_reason": "选中规格总价未完整显示",
+      "evidence": [
+        "tmall-known-skus-20261020-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "选中SKU总价被预售定金／遮罩价替代，保持未知",
+    "其余历史样本商品及当日销量TOP未核验",
+    "当前赠品、会员及优惠适用条件未完整核验"
+  ],
+  "blocker": null,
+  "storefront_card_titles": [
+    "PRAMY/柏瑞美定妆喷雾持久定妆保湿控油不易脱妆便携带",
+    "PRAMY/柏瑞美定妆喷雾持久定妆不易脱妆定妆便携带30ml",
+    "PRAMY/柏瑞美定妆喷雾持久定妆保湿控油不易脱妆-T",
+    "PRAMY/柏瑞美散粉黑胡椒散粉定妆粉定妆自然",
+    "PRAMY/柏瑞美鎏金蜜粉盒分装盒便携带粉扑定妆粉盒",
+    "PRAMY/柏瑞美定妆喷雾+黑胡椒散粉组合定妆更持久",
+    "【会员专享】柏瑞美限定购物金即充即用享折上折",
+    "PRAMY/柏瑞美定妆喷雾持久定妆控油不易脱妆快乐小狗屋联名款",
+    "PRAMY/柏瑞美定妆喷雾持久保湿不易脱妆-T",
+    "PRAMY/柏瑞美大码黄油保湿妆前乳舒缓24H服帖持妆抗暗沉"
+  ],
+  "method": "browser-act Chrome 买家前台正常网页；10月20日逐店打开",
+  "raw_audit_files": [
+    "tmall-storefront-20261020-audit.json",
+    "tmall-known-skus-20261020-audit.json"
+  ]
+}

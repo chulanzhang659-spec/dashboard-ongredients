@@ -1,1 +1,47 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"TxyQffYZTxRTl49EgPUwtw==","iv":"wvNdVLaTh1KyxWHw","ciphertext":"XkdojTDfIO28AQfJfAkRX2ZRHpycCUbiS5KZxRvjdAc1mGdVWeOEjicgJMYmmMlwqpm3B0TftMCrawBMBT5vmoFM1mVOpHMzFhvGC53FGWaNaKVQ1iy7ixL7C9JQz8jvKeXgIf14eUjqJ1E2cY0nS4GHwzLs3eFEEEgv0plQ05JshNzsM+eT7jThstIujJvlAjDd4tf1cxQAdOTXnszFkREC5vPDTlAmKfgn1f9imoGG4NRwZgeu4KMcP9KhGNlSO7qhLf6C4e9QRUsFgCnDa59nZ1ur/VZXGl1ife3KJgGRJ+QtGyHMQtEKiIC14ZbETph6orqEQfOpTQnwaV3KlTjn6hwRYxcWsjUZCv3u+MyiTiRwUIUFQ1Jd0tNgcVMNMsQV/xKslvkLfjGxR4hj9KWz69gqwN4KnHP2qrWDo6SZ5ve6MrcSDpfYUaJitCfkshsnzBVynNAWfDnNF4CpqeJZ1RbOJQUSB0j3u5IQh1IZbHmFoic33X7x9lMa/eFS42pxTZ83W3xT5imgEwnNh9EJaa4lRCZqzylWBNEmKVOBZsu9BjjvtepfesOrU0qSSvau+o72Mfr6zgWv0rVhRA551Z1IIWr7JYyoMl3UZ59lOBZLrMbLQMTAuuSJe6V1KMQuzwRBL9Azwr67yILEklE0Fuqzri+xm6Ic6cRxW8/Ik3T+brZxAQBwR2f/7bd5qLZGyiReP3Dw4ZyTEAwYqVf4c0CpuNON/xFijo1zLj2D+gmrOTB+/K3Or73hKVfSWQJOd+sKC6E6/KjbMX0ufkOpCKg/WhYMVHbtRxQCqtGf1q8K6YbBwcddfsjl6C70I3sBwlL2W3DcXdouei+O73l9MNbhx5H6we2sIfi8N7ArdCcX4PlloIhQ0CLNgbnnA4D8P+0jMq42x+WrXn09aPcrnVuXq+0P0tMlZHsIKPzSwa/6bS945O9V5qG0F1K5MFyWndpHW7nN6Tc7XFBRzcC6NCTTJkpQln9BGYgcZByfYZQlj7vhMbfBcDy3r0NBB4Ad1GKTc7lJHq0mb6jFeiB784/4lbQBrraDsCn5s6ybX1ZaCV3BdlLdf61vlHeuoaB8N5WxLiXR0JpnbXhT1naW2oMckpT37dfjaq7Zg8jiW6Uy4ZReXFPxR7g1scqD9SHp7lgHQsn2g36hqxtTvak2gsxi88Zh9MKf0F6l48kK5QFXg8KoZLLS2N2n/mJHDfJcMVcKoBTCyHBS3nj9F2k2zl3Ly1We35w0X3bq6MZ7g+crS6zlpTxgIGGpkgBewD9PBLzPNbzH1+RuidzIStKPTvFVqJaDvSl5h5vISk1rmrNu3UH0DRJJa+JtFJuy/1BWGjzCem15o1N3e+hHt/+56vbV8mbH6m7Y2fTIDyjHkj3ZKTqYORC7N9NhCocw7H/loT1y5wnNyU3LafMKor3sMsagiafkM6LwuUfrQNb2ns1TOeOQDkI9MzGbCB9WoBGSRgch8mXLok7OwNrrm4CRG1rpd1ru9cLB3QsM22zKwMu9sF5N4a/0L/T7b8hwV1PeKgi9NZ5HUUJbu8Sta8CWXErL8/K3lFfD3G6Ohihrh7C4jDE54+2W9VsdZp02KbVV4KQ1QGvxXo6exTdNCEZGXPVpTO2AMj+D3KWWosbV5sdywiD7x9Rr0hclQ/vYSZOhBRp390WVU8UvJ+EEsXzZF5MgFqAZcfdcLdzOPJkZbW3vhI+GsgfosI6zhHwZaC5Ndt/nmi+qBY7/5Pe+CjEFc2Wxj4RIhwLornFdePmwzwcZdrwO3x1GVSn2ta3BjLee08pG2SOOlxG+JIuLPtZ8GG2Ya/+EYnMVvh0GiKYIyjxZvuuLx65via4No1kYkgvhWYVStuVQkNXCJU9Yp2h5dncmAktKtntlOGacaURrKmAUIYs84MtV1Fpvyaxzzr/zR344oYvRMQazS/X+aMNT6aE0h8wN+I0m6kldP63uJDCKT/blnV+7kHgqi59r1XK9ng9BjaT6LeqIu0ePIHwB2WKF6jabWKcl7bgpGEW3BTCjShaGkV38vsfYmeSVmpP2u4lAsY+LD2NV4nFc8ideUHav2b00Qouydl8fIZcAUIYkQSpRqrHTA2VbBuTN9gQKdykLQPLKLGmJ/SMrWkL2OnlEgxx4lGMWwqAa4xFVpmgLp55jtu9gPNKu9GABztThEN3+OBtFejXhx0l/EotHKlzZd1OA/CgnRPpZK0e9Bt6mxGIRrZdaNm2ktMlAwu3azc7I9e0PV1gGSKaXVsf2ZVHatxv2aLq1ZnSmKrcNstVSCH7JkJt48MibsEvdiOjMGV1a9124HhLmetnBO92BpJW78+QKoQUthfme0wfUSvMTFFRoKVCZfX1Om3WjYv3ad2TpUWznu6+dAu2WGuZcxh6rnAxMcBUTnXP7CPSpFk6jx4iwOrFHbD2wc3pllHFsxO2we1cNJXqVQV1MGt2tOMPldjYp7q6rmwBHWEXo62TyeYNW0rYMZ0AwVzbgeY7QZfZWTrv9/kqTlIogk5RNXbmlZlZQ7fvjdv6Hs+Tsq944WdoyaJuoUqtXqnL+XsiIxy1nuPggTYXyoYtSQa9lrUjuqE0Eou9MQNn7E1ceFHNZF7wnNt3fWq1CcYZ8wxFiFbToZvKo2imj/qktLkqWXQLOe2sKpWZU7PaI1ZNXNmRJASbUc65A8YiXutaXyeVlbybR2evYjw/eq0LmOpf+H7IrEPFCf4/GcZHi3rWdoaj+yETIqcY73shzxFsAB/fbS+AMtlvEMQi3NmSztrRs8dvhKT2zYuho+AaSPwMHz9eONyIe3TCKUFzexN5Tt/Rvce8QgZSgMm1MtTQFxk6GRJ/XpLGgApxRp4WsJ5BViuhZvg08M7uIGqNN8UdlwHkL2blNeqOmZjKUaaniku3A8urYAbd09Gc/xsVb0l2DRB7zsED3N5OdYmkwu7l1lSU/RYWfFxlmsvOxmXsyYdw6QZ7oqOnwNg+QnamyX/O+AsuOhBmX65h0nSqYA38PUvEzYl6+M61hNsa/qI6Knz81OkbXkZBIWo7azrkNLpkUoCK1bMJTq0o/ptMAiyKUoITYkXjcyMXbqqH5wBf36WtnbmUQ9fTCEf0FE9HTsutjwqbTEMEuB2xyklE6G13jrgaNhAu7DkMnRGUTZutgc5jjOqNGQBsltaHsioWHYbwRy+/gNYRHmys2NIuqvEhQZqpGYKhhWqMPHJEAs2+TuIdJVGni2DjrjKQgmQB5Bu64TwUmU5/BKnCNpOVBVmY0WjNJfmPp4JWqA6z8L0fnMMRKBD9iqRK6PYBhbLg8/UEUqWTIohIpxzK3XMTlpX5aM1U6xdbatbDnInEvsPDKGkMTvgGxlS6ZEzUIjyoOVa7KeqY/dAttf/V+wrn1vmdnmQ2zMs5G3+l08oz1g1L/YoohD5HkzmYABQe8EOQ6yFf9DoqnAfV24MkM7H2G/ZiFxiXbFgbw0opkmk+VLrJ+XKONhO8xIGCWSEQu1AbqyOYS2jcgPkN5wcFTZ1SGrhFibYIilPW0m2Np0q8cS6+O2PbeUsqCmtzqdLUDU+c2TEnBTgYuE2CHJfEtwTwzq1V4AT9AMCwiPMBF6yMcAiv3Ci9TTgYdiv75yC5eCliFEpiSY0Ab5tP3XeN1jGpUPZ5qOb77HmxD2OVikWai1dWRqMtb2xLpYL304TVeDLQTaqrmV3PCZB5N+lAau/DmytHwrdq0IiPW/Opq07RJBI9n+IH2hVgiSuotmidYOo+d7Ddrsg29iK5yhRKIZpMgGPo6hReSskKtu0XkMH4xq+NJA2RTg1D8QZ3WwS3B+GXWOcPLVFsCVktfEVpSLxK6Ck9tBoRrZns6/0BJ218wkfnXNVqPN7iNoKzOfZHjj4cmf0jumUaD1AbGLqbeZZkeqMMwrKhC/tn01EF1H2IgCm2OogQZPKw7xGsYvDigePNatXMu4WLs6ObqXFCSmtddpG8A/egf2vv1epl9rjmxUpbQjVpZoWt58p2Mosw5PoFQ+ga58gsA7/jo5Yq4LNBOtD018e9ucwMeae51lTAdDUaDmiLQk1+ChYMATOvdeiiBMn4hjpk5bXu7B/2HqwLxyb9oTZ1a2ZhUGBdW7og2iQxGJEvB77KhZRmtRLbBUSJzvYWuU6cOMfGmsdPF25M3Y5QIHxvppeGj3opQSUVnTGcgtw+WFuxbe54cdrinE8wWq7rLfSz0lLqL3tLa2cdGIRhGvpxklhBdq36CLlgVfYdsjEuv6Ws+jdxhASPiemDwF2PoUiUvAlxxM09pBZu33igL4LibhQeMWqC+c9fDTEAm1svaVDcvZiJOLk0fUuAE9NmtPJEsy8wI7x+ixCG/OguuaWADfCcZM4PO9F3jR+MPEf6KDsJlqfW8+2/yxrBx+VF2/YidcG0FQZ0ZytSFGQnwXfnFUSyN7cPrOxRTFq1adiwa9pIsowMHrMsrhJ6wv1IltYx5/7lptxhfsLr0djWEmf+ZCesGgvCwlRiF0CRa1Q=="}
+{
+  "competitor_id": "planner",
+  "platform": "天猫",
+  "shop_name": "PLANNER珀兰娜官方旗舰店",
+  "shop_url": "https://planner.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-12-07T09:31:29.320359+08:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-12-07 登录淘宝买家网页逐店核验店铺，并进入首个可见商品详情；数字展示价、页面优惠提示和可见规格组合已留证。未选择SKU、未进入结算，不把页面起价当成交价。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "PLANNER珀兰娜哑光控油妆前乳磨皮打底贴贴霜隔离霜毛孔隐形神器",
+      "product_id": "594272805322",
+      "product_url": "https://detail.tmall.com/item.htm?id=594272805322",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 89.8,
+      "display_price_kind": "detail",
+      "price_label": "优惠前起价；规格未选中，非最终结算价",
+      "alternative_price": null,
+      "alternative_price_condition": null,
+      "bundle_contents_raw": "切换大图模式 哑光经典版 单支*68%顾客选择* 店长主推 哑光经典版 双支*62%老顾客选择* 万人加购 哑光经典版 单支+精华定妆喷雾30ml*11%顾客选择* 哑光柔护版【敏肌适用】单支*96%敏感肌顾客选择* 哑光柔护版【敏肌适用】双支*96%敏感肌顾客选择* 哑光柔护版【敏肌适用】单支+精华定妆喷雾30ml*96%敏感肌顾客选择* 【混合皮首选】哑光经典版+保湿版妆前乳 官方小贴士：柔护版#特添贵妇温和成分，维稳舒缓更安心✅ 专业化妆师推荐：毛孔隐形妆前乳✅",
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "优惠资格、叠加和结算页未核验",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "切换大图模式 哑光经典版 单支*68%顾客选择* 店长主推 哑光经典版 双支*62%老顾客选择* 万人加购 哑光经典版 单支+精华定妆喷雾30ml*11%顾客选择* 哑光柔护版【敏肌适用】单支*96%敏感肌顾客选择* 哑光柔护版【敏肌适用】双支*96%敏感肌顾客选择* 哑光柔护版【敏肌适用】单支+精华定妆喷雾30ml*96%敏感肌顾客选择* 【混合皮首选】哑光经典版+保湿版妆前乳 官方小贴士：柔护版#特添贵妇温和成分，维稳舒缓更安心✅ 专业化妆师推荐：毛孔隐形妆前乳✅",
+      "evidence": [
+        "daily-refresh-20261207/tmall-frontend-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未完整核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261207/tmall-frontend-audit.json"
+  ],
+  "source_record_file": "planner-tmall-20261207-observations.json"
+}

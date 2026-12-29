@@ -1,1 +1,48 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"TxyQffYZTxRTl49EgPUwtw==","iv":"KB6FXRqfRn5ANrlS","ciphertext":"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"}
+{
+  "competitor_id": "torriden",
+  "platform": "天猫",
+  "shop_name": "Torriden海外旗舰店",
+  "shop_url": "https://torriden.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-10-26T03:45:19.316283+00:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-10-26 登录买家网页逐店复查1款历史样本；核验数字展示价及页面优惠提示。选中规格、结算价和独立赠品资格尚未核验。",
+  "products": [
+    {
+      "rank": "旧样本1",
+      "rank_basis": "历史样本复查，不代表当日销量排名",
+      "title": "韩国Torriden桃瑞丹润神经酰胺唇膏精华液滋润保湿防干裂护理正品",
+      "product_id": "670812167688",
+      "product_url": "https://detail.tmall.hk/hk/item.htm?id=670812167688",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 39.41,
+      "display_price_kind": "detail",
+      "price_label": "页面展示优惠价；规格未选中，非最终结算价",
+      "alternative_price": 49.5,
+      "alternative_price_condition": "页面显示优惠前起价或标价；规格未选中",
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "优惠资格、叠加和结算页未核验",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "切换大图模式 11ml 推荐",
+      "raw_price_excerpt": "体验很好\"\n超2千回头客\n超5万人加购\n平台加补后\n￥\n39.41\n优惠前￥49.5\n10月29日 24点\n结束\n进口税 价格已含税\n已享受:\n新增商品价格解释功能\n知道了\n可再享:\n轻松领红包，惊喜周边免费拿！\n18:30前付款，10月27日送货上门，晚到必赔\n顺丰包邮\n宁波慈溪保税区 至 上海市 宝山区 \n退货宝大促价保7天无理由退货正品保障过敏包退品质严保证照公示88VIP退货包运费\n信用卡支付\n净含量\n切换大图模式",
+      "evidence": [
+        "daily-refresh-20261026/tmall-first-samples.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余历史样本与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 买家网页；2026-10-26 逐店打开商品详情",
+  "raw_audit_files": [
+    "tmall-first-samples.json"
+  ],
+  "source_record_file": "torriden-tmall-20261026-observations.json"
+}

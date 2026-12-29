@@ -1,0 +1,440 @@
+{
+  "competitor_id": "ilso",
+  "platform": "抖音",
+  "shop_name": "ILSO官方旗舰店",
+  "shop_url": "https://www.douyin.com/user/MS4wLjABAAAA39_-lr9ASKcfivsci5Tbw8lxOPMkay7Rs_QeFFI49-KKF2PqV52PjmZXlt-s8ys0",
+  "live_url": "https://live.douyin.com/961904660758",
+  "captured_at": "2026-10-21T01:52:28.733Z",
+  "capture_status": "partial_capture",
+  "scope": "10月21日Browser Act正常登录网页：已加载20张直播商品卡，非销量TOP；未完成的规格和赠品条件保持未知。",
+  "extraction_method": "Browser Act当前渲染页面DOM；未下单、未领券、未入会",
+  "products": [
+    {
+      "rank": 1,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【爆款推荐】黑头导出液+闭口水套组控油去黑头毛孔清洁zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 139.0,
+      "price_label": "直播列表起售价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "爆款推荐",
+      "raw_product_card": "x1919\n讲解中\n【爆款推荐】黑头导出液+闭口水套组控油去黑头毛孔清洁zb\n爆款推荐\n运费险7天无理由退货\n大促价\n¥139\n起\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json",
+        "../patrol-chrome-20261021/ilso-list.png"
+      ]
+    },
+    {
+      "rank": 2,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【虞书欣同款包挂帆布包后续发货】ilso一苏黑头导出液+闭口水套组",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 300.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "代言人同款，预售",
+      "raw_product_card": "2\n【虞书欣同款包挂帆布包后续发货】ilso一苏黑头导出液+闭口水套组\n代言人同款，预售\n运费险7天无理由退货\n大促价\n¥300\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 3,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【虞书欣蓝红cp全套周边】ilso一苏黑头导出液+闭口水礼盒+抽亲签",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 399.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "代言人同款礼盒全套周边",
+      "raw_product_card": "3\n【虞书欣蓝红cp全套周边】ilso一苏黑头导出液+闭口水礼盒+抽亲签\n代言人同款礼盒全套周边\n运费险7天无理由退货\n大促价\n¥399\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 4,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【清痘贴】ILSO一苏啵啵清痘贴痘痘贴祛痘控油舒缓妆前遮瑕盒装",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 49.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "痘贴",
+      "raw_product_card": "4\n【清痘贴】ILSO一苏啵啵清痘贴痘痘贴祛痘控油舒缓妆前遮瑕盒装\n痘贴\n运费险7天无理由退货\n大促价\n¥49\n¥69\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 5,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【联名鼻贴】ILSO一苏蜡笔小新联名去黑头鼻贴导出收缩毛孔控油清洁",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 39.0,
+      "price_label": "直播列表起售价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "温和去黑白头，嫩肤收敛毛孔",
+      "raw_product_card": "5\n【联名鼻贴】ILSO一苏蜡笔小新联名去黑头鼻贴导出收缩毛孔控油清洁\n温和去黑白头，嫩肤收敛毛孔\n运费险7天无理由退货\n大促价\n¥39\n起\n¥45\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 6,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【蜡笔小新150g套盒】ilso黑头导出液控油去黑头深层清洁韩女zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 149.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "导出液150g囤货，无冷敷仪",
+      "raw_product_card": "6\n【蜡笔小新150g套盒】ilso黑头导出液控油去黑头深层清洁韩女zb\n导出液150g囤货，无冷敷仪\n运费险7天无理由退货\n¥149\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 7,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【毛孔收缩精华】ilso一苏辣木籽精华保湿嫩肤收缩紧致毛孔30mlzb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 129.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "保湿细肤，收敛毛孔",
+      "raw_product_card": "7\n【毛孔收缩精华】ilso一苏辣木籽精华保湿嫩肤收缩紧致毛孔30mlzb\n保湿细肤，收敛毛孔\n运费险7天无理由退货\n大促价\n¥129\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 8,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【联名上线】ILSO一苏闭口水HelloKitty联名去粉刺舒缓祛痘控油zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 99.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "联名闭口水",
+      "raw_product_card": "8\n【联名上线】ILSO一苏闭口水HelloKitty联名去粉刺舒缓祛痘控油zb\n联名闭口水\n运费险7天无理由退货\n¥99\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 9,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【联名洁面】ilso一苏蜡笔小新联名款洗面奶丝柔净润温和清洁保湿zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 59.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "联名洗面奶",
+      "raw_product_card": "9\n【联名洁面】ilso一苏蜡笔小新联名款洗面奶丝柔净润温和清洁保湿zb\n联名洗面奶\n运费险7天无理由退货\n¥59\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 10,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【ilso一苏】鱼腥草精华双效安肤精华液细致嫩肤补水保湿zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 129.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "新一代退红思路油敏肌",
+      "raw_product_card": "10\n【ilso一苏】鱼腥草精华双效安肤精华液细致嫩肤补水保湿zb\n新一代退红思路油敏肌\n运费险7天无理由退货\n大促价\n¥129\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 11,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【官方CP组】ilso黑头导出液辣木籽精华保湿补水去黑头收缩毛孔zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 238.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "黑头导出液+辣木籽精华套组",
+      "raw_product_card": "11\n【官方CP组】ilso黑头导出液辣木籽精华保湿补水去黑头收缩毛孔zb\n黑头导出液+辣木籽精华套组\n运费险7天无理由退货\n大促价\n¥238\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 12,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "ilso一苏蜡笔小新联名紧致弹润精华棉片罐装zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 79.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "棉片罐装",
+      "raw_product_card": "12\nilso一苏蜡笔小新联名紧致弹润精华棉片罐装zb\n棉片罐装\n运费险7天无理由退货\n¥79\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 13,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "ILSO一苏蜡笔小新联名舒缓弹润冰美式棉片盒装",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 49.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "棉片盒装",
+      "raw_product_card": "13\nILSO一苏蜡笔小新联名舒缓弹润冰美式棉片盒装\n棉片盒装\n运费险7天无理由退货\n¥49\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 14,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【韩女水光肌】ILSO沁润紧致凉感毛孔面膜补水保湿舒缓温和 ZB",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 49.9,
+      "price_label": "直播列表起售价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "新客宠粉福利",
+      "raw_product_card": "14\n【韩女水光肌】ILSO沁润紧致凉感毛孔面膜补水保湿舒缓温和 ZB\n新客宠粉福利\n运费险7天无理由退货\n¥49.9\n起\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 15,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "ILSO去黑头收缩毛孔控油温和不刺激清爽净颜鼻贴zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 49.0,
+      "price_label": "直播列表起售价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "ilso鼻贴特批机制",
+      "raw_product_card": "15\nILSO去黑头收缩毛孔控油温和不刺激清爽净颜鼻贴zb\nilso鼻贴特批机制\n运费险7天无理由退货\n¥49\n起\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 16,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【ilso一苏】双头冷敷仪面部收缩毛孔冰锤冰敷舒缓美容神器zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 79.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "冰凉冻感，物理冷敷舒缓皮肤",
+      "raw_product_card": "16\n【ilso一苏】双头冷敷仪面部收缩毛孔冰锤冰敷舒缓美容神器zb\n冰凉冻感，物理冷敷舒缓皮肤\n运费险7天无理由退货\n大促价\n¥79\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 17,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "ILSO黑头导出液旅行装5g*1",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 9.9,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "",
+      "raw_product_card": "17\nILSO黑头导出液旅行装5g*1\n运费险7天无理由退货\n¥9.9\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 18,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【ilso一苏】人体工学黑头铲去粉刺去黑头净颜洁净面部便携清洁zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 39.9,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "毛孔清洁CP，轻刮去除黑白污垢",
+      "raw_product_card": "18\n【ilso一苏】人体工学黑头铲去粉刺去黑头净颜洁净面部便携清洁zb\n毛孔清洁CP，轻刮去除黑白污垢\n运费险7天无理由退货\n大促价\n¥39.9\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 19,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【ilso一苏】亲肤湿敷棉敷脸专用湿敷毛孔清洁搭配50片/盒zb",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 29.9,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "",
+      "raw_product_card": "19\n【ilso一苏】亲肤湿敷棉敷脸专用湿敷毛孔清洁搭配50片/盒zb\n运费险7天无理由退货\n大促价\n¥29.9\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 20,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11特批机制】ilso一苏黑头导出液+闭口水+辣木籽精华套组囤货装",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 300.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "代言人同款，部分周边",
+      "raw_product_card": "20\n【双11特批机制】ilso一苏黑头导出液+闭口水+辣木籽精华套组囤货装\n代言人同款，部分周边\n运费险7天无理由退货\n大促价\n¥300\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-21T01:52:28.733Z",
+      "evidence": [
+        "../patrol-chrome-20261021/ilso-authenticated-list.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品选中SKU及价格",
+    "赠品适用规格和完整资格",
+    "稳定商品ID与商品链接",
+    "第二个同规格同优惠可比快照"
+  ]
+}

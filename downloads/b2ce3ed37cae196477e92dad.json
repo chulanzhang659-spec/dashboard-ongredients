@@ -1,1 +1,65 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"TxyQffYZTxRTl49EgPUwtw==","iv":"YO6qMH9TIPhOY/26","ciphertext":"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"}
+{
+  "competitor_id": "planner",
+  "platform": "抖音",
+  "shop_name": "PLANNER珀兰娜官方旗舰店",
+  "shop_url": "https://www.douyin.com/user/MS4wLjABAAAAVZxyGwEdikUg9PELAldJGwlefGOZWQvAA0EkS7gdK1I",
+  "live_url": "https://live.douyin.com/69665277939",
+  "captured_at": "2026-12-13T09:50:43.500626+08:00",
+  "capture_status": "partial_capture",
+  "scope": "已逐店打开抖音直播间并读取最多5条商品卡；列表价和活动文案仅作当时快照，选中SKU、赠品资格和销量排名未核验。",
+  "extraction_method": "Browser Act读取正常Chrome网页可见商品列表；未进入结算或读取隐藏接口",
+  "products": [
+    {
+      "rank": 1,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双12抢购】PLANNER珀兰娜妆前乳控油隐毛孔不卡粉持妆隔离贴贴霜",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 69.0,
+      "price_label": "直播列表起价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 2,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双12抢购】PLANNER珀兰娜妆前乳粉饼CP套装隐毛孔清透持久控油",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 199.0,
+      "price_label": "直播列表起价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 3,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双12抢购】PLANNER珀兰娜控油妆前乳精华定妆喷雾组合锁妆贴肌",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 89.0,
+      "price_label": "直播列表起价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    }
+  ],
+  "missing": [
+    "选中SKU价格",
+    "赠品资格及库存",
+    "商品稳定链接",
+    "销量排名口径"
+  ],
+  "source_record_file": "planner-douyin-20261213-observations.json"
+}

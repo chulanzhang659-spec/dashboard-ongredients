@@ -1,0 +1,20 @@
+{
+  "competitor_id": "planner",
+  "platform": "天猫",
+  "shop_name": "PLANNER珀兰娜官方旗舰店",
+  "shop_url": "https://planner.tmall.com",
+  "captured_at": "2026-10-20T04:01:55.215Z",
+  "capture_status": "partial_capture",
+  "scope": "10月20日已打开店铺公开首页；商品详情未完成当日价格与规格复核",
+  "products": [],
+  "missing": [
+    "商品详情、选中SKU总价、优惠及赠品仍沿用有日期的历史记录"
+  ],
+  "blocker": "Error 210222: Navigation did not reach DOMContentLoaded before timeout.",
+  "method": "browser-act Chrome 买家前台正常网页；10月20日逐店打开",
+  "raw_audit_files": [
+    "tmall-storefront-20261020-audit.json",
+    "tmall-known-skus-20261020-audit.json"
+  ],
+  "source_record_file": "planner-tmall-20261020-observations.json"
+}
